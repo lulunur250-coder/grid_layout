@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GridLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:columnCount="1"
+    android:padding="30dp"
+    android:alignmentMode="alignMargins"
+    android:background="#69F3DE21"> <TextView
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="Login"
+    android:textSize="32sp"
+    android:textStyle="bold"
+    android:layout_gravity="center_horizontal"
+    android:layout_marginBottom="40dp"
+    android:textColor="#E45F59"/>
+
+    <EditText
+        android:id="@+id/etUserGrid"
+        android:layout_width="300dp"
+        android:layout_height="wrap_content"
+        android:hint="Username"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="15dp"
+        android:padding="15dp"
+        android:background="@android:drawable/editbox_background"/>
+
+    <EditText
+        android:id="@+id/etPassGrid"
+        android:layout_width="300dp"
+        android:layout_height="wrap_content"
+        android:hint="Password"
+        android:inputType="textPassword"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="30dp"
+        android:padding="15dp"
+        android:background="@android:drawable/editbox_background"/>
+
+    <Button
+        android:id="@+id/btnLoginGrid"
+        android:layout_width="300dp"
+        android:layout_height="wrap_content"
+        android:text="MASUK"
+        android:layout_gravity="center_horizontal"
+        android:backgroundTint="#B2E45151"
+        android:textColor="#FFFFFF"
+        android:padding="15dp"/>
+
+</GridLayout>
